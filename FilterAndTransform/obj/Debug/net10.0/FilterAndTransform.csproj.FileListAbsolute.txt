@@ -1,0 +1,15 @@
+C:\Users\Muhmmad Gamal\source\repos\FilterAndTransform\FilterAndTransform\bin\Debug\net10.0\FilterAndTransform.exe
+C:\Users\Muhmmad Gamal\source\repos\FilterAndTransform\FilterAndTransform\bin\Debug\net10.0\FilterAndTransform.deps.json
+C:\Users\Muhmmad Gamal\source\repos\FilterAndTransform\FilterAndTransform\bin\Debug\net10.0\FilterAndTransform.runtimeconfig.json
+C:\Users\Muhmmad Gamal\source\repos\FilterAndTransform\FilterAndTransform\bin\Debug\net10.0\FilterAndTransform.dll
+C:\Users\Muhmmad Gamal\source\repos\FilterAndTransform\FilterAndTransform\bin\Debug\net10.0\FilterAndTransform.pdb
+C:\Users\Muhmmad Gamal\source\repos\FilterAndTransform\FilterAndTransform\obj\Debug\net10.0\FilterAndTransform.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Muhmmad Gamal\source\repos\FilterAndTransform\FilterAndTransform\obj\Debug\net10.0\FilterAndTransform.AssemblyInfoInputs.cache
+C:\Users\Muhmmad Gamal\source\repos\FilterAndTransform\FilterAndTransform\obj\Debug\net10.0\FilterAndTransform.AssemblyInfo.cs
+C:\Users\Muhmmad Gamal\source\repos\FilterAndTransform\FilterAndTransform\obj\Debug\net10.0\FilterAndTransform.csproj.CoreCompileInputs.cache
+C:\Users\Muhmmad Gamal\source\repos\FilterAndTransform\FilterAndTransform\obj\Debug\net10.0\FilterAndTransform.sourcelink.json
+C:\Users\Muhmmad Gamal\source\repos\FilterAndTransform\FilterAndTransform\obj\Debug\net10.0\FilterAndTransform.dll
+C:\Users\Muhmmad Gamal\source\repos\FilterAndTransform\FilterAndTransform\obj\Debug\net10.0\refint\FilterAndTransform.dll
+C:\Users\Muhmmad Gamal\source\repos\FilterAndTransform\FilterAndTransform\obj\Debug\net10.0\FilterAndTransform.pdb
+C:\Users\Muhmmad Gamal\source\repos\FilterAndTransform\FilterAndTransform\obj\Debug\net10.0\FilterAndTransform.genruntimeconfig.cache
+C:\Users\Muhmmad Gamal\source\repos\FilterAndTransform\FilterAndTransform\obj\Debug\net10.0\ref\FilterAndTransform.dll
